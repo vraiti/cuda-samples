@@ -1,0 +1,3 @@
+    std::cout << "Matrix multiplication completed for " << n << "x" << n << " matrices." << std::endl;
+mmm_cpu
+mmm_cuda
